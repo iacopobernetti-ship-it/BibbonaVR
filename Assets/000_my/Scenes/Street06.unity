@@ -1117,7 +1117,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LCCRendererVR
   m_manager: {fileID: 441486804}
-  m_FilePath: http://www.perclabresearch.it/LCC/Bibbona/06/lcc2-result/Bibbona06.lcc2
+  m_FilePath: http://www.perclabresearch.it/LCC/Bibbona/06/Bibbona06.lcc2
   useProjectSource: 1
   source: 0
   localRelativePath: LCC/06/Bibbona06.lcc2

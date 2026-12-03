@@ -149,17 +149,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LCCRendererVR
   m_manager: {fileID: 1039486081}
-  m_FilePath: http://www.perclabresearch.it/LCC/Caldana/Caldana05/Caldana05.lcc2
+  m_FilePath: http://www.perclabresearch.it/LCC/Bibbona/01/Bibbona01.lcc2
   useProjectSource: 0
   source: 0
-  localRelativePath: LCC/Caldana05/Caldana05.lcc2
+  localRelativePath: LCC/01/Bibbona01.lcc2
   splatDepthWrite: 1
   maxBufferSplat10k: 0
   maxRenderSplats10k: 0
   startLod: 2
   detailLevel: 0
   maxViewDistance: 0
+  defaultFar: 0
   forceChunkOnPc: 1
+  pcXrAsQuest: 0
   renderEnvironment: 1
   disposeOnDestroy: 1
 --- !u!4 &181832050

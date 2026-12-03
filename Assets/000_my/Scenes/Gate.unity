@@ -1113,7 +1113,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LCCRendererVR
   m_manager: {fileID: 441486804}
-  m_FilePath: http://www.perclabresearch.it/LCC/Bibbona/09/lcc2-result/Bibbona09.lcc2
+  m_FilePath: http://www.perclabresearch.it/LCC/Bibbona/09/Bibbona09.lcc2
   useProjectSource: 1
   source: 0
   localRelativePath: LCC/09/Bibbona09.lcc2
@@ -1123,7 +1123,9 @@ MonoBehaviour:
   startLod: 0
   detailLevel: 100
   maxViewDistance: 0
-  forceChunkOnPc: 1
+  defaultFar: 0
+  forceChunkOnPc: 0
+  pcXrAsQuest: 0
   renderEnvironment: 1
   disposeOnDestroy: 1
 --- !u!4 &1853589950
@@ -1295,6 +1297,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Artemis.Thermal.ThermalSurface
   exactOverlayMaterial: {fileID: 2100000, guid: 471329492318cd54e8af9143d60a6fc9, type: 2}
   useExactOverlay: 1
+  maxMissingPercent: 10
 --- !u!114 &2101854656
 MonoBehaviour:
   m_ObjectHideFlags: 0
