@@ -1124,7 +1124,7 @@ MonoBehaviour:
   detailLevel: 100
   maxViewDistance: 0
   defaultFar: 0
-  forceChunkOnPc: 0
+  forceChunkOnPc: 1
   pcXrAsQuest: 0
   renderEnvironment: 1
   disposeOnDestroy: 1
