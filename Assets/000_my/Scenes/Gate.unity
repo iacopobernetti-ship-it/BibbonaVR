@@ -1174,7 +1174,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Caldana.Flow.XrRigPlacer
   useColliderCentre: 0
   spawnPoint: {fileID: 2089615636}
-  scatterRadius: 0.8
+  scatterRadius: 0.2
   snapToGround: 1
   groundLayer:
     serializedVersion: 2
